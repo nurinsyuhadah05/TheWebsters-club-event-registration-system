@@ -36,6 +36,6 @@ Club Event Registration System
 - Admins can manage club information and user accounts.
 
 #ERD with relationship
-
+![Club Event Registration System ERD](ERD.drawio.png)
 #Sequence diagram.
 #References. 
