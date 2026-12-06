@@ -1,8 +1,10 @@
 # **Name and Matric No of the group members**
 
-- NURIN SYUHADAH BINTI KHAIRUDIN 2412808
-- AFRINA MUHAINI BINTI KAMARUL AZIAN 2511932
-- SITI NOORAISYAH BINTI KAMARRUDIN 2410500
+| Name | Matric number | Contribution |
+|---|---|---|
+| AFRINA MUHAINI BINTI KAMARUL AZIAN | 2511932 | Member 1 |
+| NURIN SYUHADAH BINTI KHAIRUDIN | 2412808 | Member 2 |
+| SITI NOORAISYAH BINTI KAMARRUDIN | 2410500 | Member 3 |
 
 # **Title of the project**
 - Club Event Registration System
