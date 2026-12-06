@@ -5,7 +5,7 @@
 - SITI NOORAISYAH BINTI KAMARRUDIN 2410500
 
 #**Title of the project**
-Club Event Registration System
+- Club Event Registration System
 
 #**Introduction** 
 #**Objectives**
