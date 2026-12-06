@@ -48,3 +48,34 @@ University clubs organize workshops, academic talks, volunteer programmes and re
 ![Club Event Registration System ERD](ERD.drawio.png)
 # **Sequence diagram**
 
+## MVC architecture
+
+
+```mermaid
+flowchart TD
+    U[Guest / Student / Organizer / Admin] --> B[Browser: Blade HTML CSS JavaScript]
+    B --> R[Laravel web routes]
+    R --> M[Web middleware: session CSRF guest auth throttle where configured]
+    M --> C[Controllers: request validation and role checks]
+    C --> E[Eloquent models]
+    E <--> D[(MySQL database)]
+    C <--> S[Public disk: event posters]
+    C --> V[Blade views / redirects / CSV response]
+    V --> B
+    B --> A[Local CSS JS video captions and poster assets]
+```
+
+| Controller | Responsibility |
+|---|---|
+| AuthController | Register, login, logout; session regeneration and password hashing |
+| EventController | Browse/filter events, details, CRUD, poster storage, catalog validation |
+| DashboardController | Personal dashboard, joined and hosted events |
+| RegistrationController | Register and cancel, capacity and duplicate checks, pending-only cancellation |
+| AdminController | User role management and system events |
+| ParticipantController | Participant lists and attendance updates |
+| CatalogController | Admin club and category CRUD |
+| ReportController | Role-scoped statistics, date filtering and CSV export |
+
+Models: User, Event, Registration, Club, Category. Views reside in resources/views (auth, events, admin, reports, layouts and dashboard). Routes are in routes/web.php. Static media is served locally from public. MySQL stores records, while event poster files reside on the public disk. File sessions are used in the user's reported local configuration. Roles are enforced in controllers/model helpers as well as navigation visibility.
+
+The latest supplied routes define 27 application routes; the previous local route count including three framework routes was expected to be 30. No new routes or migrations are needed for documentation. Reports exclude pending from the attendance rate denominator and show N/A when no attendance is marked. Catalog names are validated and associated by string rather than foreign-key IDs.
