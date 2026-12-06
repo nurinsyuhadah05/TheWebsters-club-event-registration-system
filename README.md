@@ -1,17 +1,17 @@
-#**Name and Matric No of the group members**
+# **Name and Matric No of the group members**
 
 - NURIN SYUHADAH BINTI KHAIRUDIN 2412808
 - AFRINA MUHAINI BINTI KAMARUL AZIAN 2511932
 - SITI NOORAISYAH BINTI KAMARRUDIN 2410500
 
-#**Title of the project**
+# **Title of the project**
 - Club Event Registration System
 
-#**Introduction** 
+# **Introduction** 
 
-#**Objectives**
+# **Objectives**
 
-#**Features and functionalities**
+# **Features and functionalities**
 ### 3.1 User Management
 - Students can create an account and log in to the system.
 - Users can access features based on their assigned roles.
@@ -37,7 +37,7 @@
 - Users can view club information.
 - Admins can manage club information and user accounts.
 
-#**ERD with relationship**
+# **ERD with relationship**
 ![Club Event Registration System ERD](ERD.drawio.png)
-#**Sequence diagram**
+# **Sequence diagram**
 
