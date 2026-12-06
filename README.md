@@ -50,6 +50,101 @@ University clubs organize workshops, academic talks, volunteer programmes and re
 ![Club Event Registration System ERD](ERD.drawio.png)
 # **Sequence diagram**
 
+
+## System Overview
+
+ClubConnect is a web-based Club Event Registration System developed using the Laravel framework. The system provides a centralized platform for university students to discover and register for club events.
+
+The system supports three main types of users:
+
+- **Students:** Can register an account, log in, browse available events, view event details, register for events and cancel their registrations.
+- **Club Committees:** Can create, update and delete events, view registered participants and manage registration status.
+- **Administrators:** Can manage user accounts, manage clubs and monitor all events.
+
+ClubConnect uses the Model-View-Controller (MVC) architecture. Laravel handles application processing, Blade displays web pages and MySQL stores user, event, club and registration information.
+
+## User Interaction Flow
+
+### 1. Student Flow
+1. Register an account or Login.
+2. Access Student Dashboard.
+3. Browse and Search Events.
+4. View Event Details.
+5. Register for an Event.
+6. View My Registrations or Cancel Registration.
+
+### 2. Club Committee Flow
+1. Login to the System.
+2. Access Committee Dashboard.
+3. Create, Edit or Delete Events.
+4. View Registered Participants.
+5. Manage Registration Status and Attendance.
+
+### 3. Admin Flow
+1. Login to the System.
+2. Access Admin Dashboard.
+3. View and Manage User Accounts.
+4. Manage Clubs.
+5. Monitor All Events.
+
+## Sequence Diagram
+
+### Student Event Registration
+
+```mermaid
+sequenceDiagram
+    actor Student
+    participant Browser
+    participant Laravel
+    participant RC as RegistrationController
+    participant EM as Event Model
+    participant RM as Registration Model
+    participant DB as MySQL Database
+
+    Student->>Browser: Login and view events
+    Browser->>Laravel: Request event list
+    Laravel-->>Browser: Display available events
+
+    Student->>Browser: Select event and click Register
+    Browser->>RC: Send registration request
+
+    RC->>EM: Check event capacity
+    EM->>DB: Retrieve event information
+    DB-->>EM: Return event details
+    EM-->>RC: Return capacity information
+
+    RC->>RM: Check existing registration
+    RM->>DB: Check student registration
+    DB-->>RM: Return registration result
+    RM-->>RC: Return result
+
+    alt Event available and no duplicate
+        RC->>RM: Create registration
+        RM->>DB: Save registration
+        DB-->>RM: Registration saved
+        RM-->>RC: Success
+        RC-->>Browser: Registration successful
+    else Event full or duplicate
+        RC-->>Browser: Display error message
+    end
+
+    Browser-->>Student: Show registration result
+```
+
+## How the System Works
+
+ClubConnect operates using the Model-View-Controller (MVC) architecture.
+
+1. **User Interaction:** Users access ClubConnect through a web browser and perform actions such as logging in, browsing events or registering for events.
+
+2. **Routing:** Laravel routes receive user requests and direct them to the appropriate controllers.
+
+3. **Controller Processing:** Controllers handle application logic, validate user input and process requests based on the user's role.
+
+4. **Model and Database:** Eloquent models interact with the MySQL database to retrieve, insert, update or delete information.
+
+5. **View Response:** Laravel returns the appropriate Blade view to display information, success messages or error messages to the user.
+
 ## MVC architecture
 
 
