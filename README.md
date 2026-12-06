@@ -7,7 +7,7 @@
 | SITI NOORAISYAH BINTI KAMARRUDIN | 2410500 | Member 3 |
 
 # **Title of the project**
-- Club Event Registration System
+- ClubConnect: Club Event Registration System
 
 # **Introduction** 
 University clubs organize workshops, academic talks, volunteer programmes and recreational activities. When event announcements and registrations are distributed across separate messages, forms and spreadsheets, students may struggle to discover suitable activities and organizers may have difficulty monitoring capacity, participant lists and attendance. ClubConnect provides a centralized Laravel web application for discovering, organizing and joining campus activities. The project is intended for beneficial, Shariah-compliant university events.
