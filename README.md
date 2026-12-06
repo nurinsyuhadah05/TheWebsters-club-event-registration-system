@@ -20,6 +20,40 @@ University clubs organize workshops, academic talks, volunteer programmes and re
 5. Support participant attendance, club/category administration and role-scoped reporting.
 6. Provide a responsive interface with local graphics, poster previews and accessible instructional media.
 
+## Project Scope
+
+ClubConnect is a web-based Club Event Registration System designed to simplify the management and registration of university club events. The system provides a centralized platform for students, club organizers and administrators.
+
+### In Scope
+
+- User registration, login and logout.
+- Role-based access control for students, organizers and administrators.
+- Event creation, viewing, updating and deletion.
+- Online event registration and cancellation.
+- Event searching and filtering by club and category.
+- Event capacity management and duplicate registration prevention.
+- Participant and attendance management.
+- Club and category management.
+- Dashboard, statistical reports and CSV export.
+- Event poster uploads and multimedia content.
+- Responsive web interface for desktop and mobile devices.
+
+### Out of Scope
+
+- Online payment and ticket purchasing.
+- QR code-based attendance tracking.
+- Dedicated Android and iOS applications.
+- Integration with external university management systems.
+- Automated email and SMS notifications.
+
+### Target Users
+
+| User | Responsibility |
+| --- | --- |
+| Student | Browse events, register and manage personal registrations. |
+| Organizer | Create events, manage participants and record attendance. |
+| Administrator | Manage users, clubs, categories, events and system reports. |
+
 # **Features and functionalities**
 ### 1. User Management
 - Students can create an account and log in to the system.
