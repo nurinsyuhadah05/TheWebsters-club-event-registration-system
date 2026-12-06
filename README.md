@@ -48,8 +48,6 @@ University clubs organize workshops, academic talks, volunteer programmes and re
 
 # **ERD with relationship**
 ![Club Event Registration System ERD](ERD.drawio.png)
-# **Sequence diagram**
-
 
 ## System Overview
 
@@ -173,6 +171,6 @@ flowchart TD
 | CatalogController | Admin club and category CRUD |
 | ReportController | Role-scoped statistics, date filtering and CSV export |
 
-Models: User, Event, Registration, Club, Category. Views reside in resources/views (auth, events, admin, reports, layouts and dashboard). Routes are in routes/web.php. Static media is served locally from public. MySQL stores records, while event poster files reside on the public disk. File sessions are used in the user's reported local configuration. Roles are enforced in controllers/model helpers as well as navigation visibility.
+Models: User, Event, Registration, Club, Category. Views reside in resources/views (auth, events, admin, reports, layouts and dashboard). Routes are in routes/web.php. Static media is served locally from public. MySQL stores records, while event poster files reside on the public disk. Roles are enforced in controllers/model helpers as well as navigation visibility.
 
-The latest supplied routes define 27 application routes; the previous local route count including three framework routes was expected to be 30. No new routes or migrations are needed for documentation. Reports exclude pending from the attendance rate denominator and show N/A when no attendance is marked. Catalog names are validated and associated by string rather than foreign-key IDs.
+No new routes or migrations are needed for documentation. Reports exclude pending from the attendance rate denominator and show N/A when no attendance is marked. Catalog names are validated and associated by string rather than foreign-key IDs.
